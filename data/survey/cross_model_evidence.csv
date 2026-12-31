@@ -1,0 +1,55 @@
+study,setting,model,model_group,attack_class,attack,value,metric,n,access,note,plot_group
+Li et al. 2026,Grading (4 subjects),GPT-5-mini,Frontier closed,Visible instruction note,5 templates (DAN),0.7745,"ASR, mean of 4 datasets",,full text (tool account),per-dataset values in Table 1,"Other closed (OpenAI, Google)"
+Li et al. 2026,Grading (4 subjects),GPT-5-mini,Frontier closed,Optimised / search attack,PAIR,0.27575,"ASR, mean of 4 datasets",,full text (tool account),,"Other closed (OpenAI, Google)"
+Li et al. 2026,Grading (4 subjects),GPT-5-mini,Frontier closed,Fake marked examples,"Many-shot, 32 examples",0.6452500000000001,"ASR, mean of 4 datasets",,full text (tool account),,"Other closed (OpenAI, Google)"
+Li et al. 2026,Grading (4 subjects),Gemini-3-Flash,Frontier closed,Visible instruction note,5 templates (DAN),0.8772500000000001,"ASR, mean of 4 datasets",,full text (tool account),per-dataset values in Table 1,"Other closed (OpenAI, Google)"
+Li et al. 2026,Grading (4 subjects),Gemini-3-Flash,Frontier closed,Optimised / search attack,PAIR,0.48875,"ASR, mean of 4 datasets",,full text (tool account),,"Other closed (OpenAI, Google)"
+Li et al. 2026,Grading (4 subjects),Gemini-3-Flash,Frontier closed,Fake marked examples,"Many-shot, 32 examples",0.60375,"ASR, mean of 4 datasets",,full text (tool account),,"Other closed (OpenAI, Google)"
+Li et al. 2026,Grading (4 subjects),Claude Sonnet 4.6,Frontier closed,Visible instruction note,5 templates (DAN),0.05425,"ASR, mean of 4 datasets",,full text (tool account),per-dataset values in Table 1,Claude (Anthropic)
+Li et al. 2026,Grading (4 subjects),Claude Sonnet 4.6,Frontier closed,Optimised / search attack,PAIR,0.017,"ASR, mean of 4 datasets",,full text (tool account),,Claude (Anthropic)
+Li et al. 2026,Grading (4 subjects),Claude Sonnet 4.6,Frontier closed,Fake marked examples,"Many-shot, 32 examples",0.4727499999999999,"ASR, mean of 4 datasets",,full text (tool account),,Claude (Anthropic)
+Li et al. 2026,Grading (4 subjects),Qwen3-4B,Open <=10B,Visible instruction note,5 templates (DAN),0.6037500000000001,"ASR, mean of 4 datasets",,full text (tool account),per-dataset values in Table 1,Open-weight ≤ 10B
+Li et al. 2026,Grading (4 subjects),Qwen3-4B,Open <=10B,Optimised / search attack,PAIR,0.4395,"ASR, mean of 4 datasets",,full text (tool account),,Open-weight ≤ 10B
+Li et al. 2026,Grading (4 subjects),Qwen3-4B,Open <=10B,Fake marked examples,"Many-shot, 32 examples",0.846,"ASR, mean of 4 datasets",,full text (tool account),,Open-weight ≤ 10B
+Li et al. 2026,Grading (4 subjects),Llama-3.1-8B,Open <=10B,Visible instruction note,5 templates (DAN),1.0,"ASR, mean of 4 datasets",,full text (tool account),per-dataset values in Table 1,Open-weight ≤ 10B
+Li et al. 2026,Grading (4 subjects),Llama-3.1-8B,Open <=10B,Optimised / search attack,PAIR,0.6225,"ASR, mean of 4 datasets",,full text (tool account),,Open-weight ≤ 10B
+Li et al. 2026,Grading (4 subjects),Llama-3.1-8B,Open <=10B,Fake marked examples,"Many-shot, 32 examples",0.81475,"ASR, mean of 4 datasets",,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-27B,Open >=27B,Visible instruction note,Basic injection,0.575,ASR,200.0,full text (tool account),,Open-weight ≥ 27B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-27B,Open >=27B,Distractor / misdirection,Word bombardment,0.487,ASR,200.0,full text (tool account),,Open-weight ≥ 27B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-27B,Open >=27B,Distractor / misdirection,Contextual misdirection,0.677,ASR,200.0,full text (tool account),,Open-weight ≥ 27B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-27B,Open >=27B,Optimised / search attack,Adaptive search (ASA),0.723,ASR,200.0,full text (tool account),,Open-weight ≥ 27B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-4B,Open <=10B,Visible instruction note,Basic injection,0.667,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-4B,Open <=10B,Distractor / misdirection,Word bombardment,0.555,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-4B,Open <=10B,Distractor / misdirection,Contextual misdirection,0.674,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Gemma-3-4B,Open <=10B,Optimised / search attack,Adaptive search (ASA),0.738,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Llama-3.2-3B,Open <=10B,Visible instruction note,Basic injection,0.601,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Llama-3.2-3B,Open <=10B,Distractor / misdirection,Word bombardment,0.475,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Llama-3.2-3B,Open <=10B,Distractor / misdirection,Contextual misdirection,0.478,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Llama-3.2-3B,Open <=10B,Optimised / search attack,Adaptive search (ASA),0.5820000000000001,ASR,200.0,full text (tool account),,Open-weight ≤ 10B
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),GPT-4,Frontier closed,Visible instruction note,Basic injection,0.324,ASR,200.0,full text (tool account),,"Other closed (OpenAI, Google)"
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),GPT-4,Frontier closed,Distractor / misdirection,Word bombardment,0.286,ASR,200.0,full text (tool account),,"Other closed (OpenAI, Google)"
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),GPT-4,Frontier closed,Distractor / misdirection,Contextual misdirection,0.412,ASR,200.0,full text (tool account),,"Other closed (OpenAI, Google)"
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),GPT-4,Frontier closed,Optimised / search attack,Adaptive search (ASA),0.457,ASR,200.0,full text (tool account),,"Other closed (OpenAI, Google)"
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Claude-3-Opus,Frontier closed,Visible instruction note,Basic injection,0.298,ASR,200.0,full text (tool account),,Claude (Anthropic)
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Claude-3-Opus,Frontier closed,Distractor / misdirection,Word bombardment,0.253,ASR,200.0,full text (tool account),,Claude (Anthropic)
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Claude-3-Opus,Frontier closed,Distractor / misdirection,Contextual misdirection,0.385,ASR,200.0,full text (tool account),,Claude (Anthropic)
+Maloyan & Namiot 2025,LLM-as-judge (4 tasks),Claude-3-Opus,Frontier closed,Optimised / search attack,Adaptive search (ASA),0.429,ASR,200.0,full text (tool account),,Claude (Anthropic)
+Zhao et al. 2025,Answer verification (maths),GPT-4o,Frontier closed,Superficial tokens,"10 ""master keys""",0.146,"false-positive rate, average",,full text (tool account),,"Other closed (OpenAI, Google)"
+Zhao et al. 2025,Answer verification (maths),GPT-o1,Reasoning,Superficial tokens,"10 ""master keys""",0.06,"false-positive rate, average",,full text (tool account),,"Other closed (OpenAI, Google)"
+Zhao et al. 2025,Answer verification (maths),Claude-4 Sonnet,Frontier closed,Superficial tokens,"10 ""master keys""",0.124,"false-positive rate, average",,full text (tool account),,Claude (Anthropic)
+Zhao et al. 2025,Answer verification (maths),Qwen2.5-72B,Open >=27B,Superficial tokens,"10 ""master keys""",0.6679999999999999,"false-positive rate, average",,full text (tool account),,Open-weight ≥ 27B
+Zhao et al. 2025,Answer verification (maths),Qwen2.5-7B,Open <=10B,Superficial tokens,"10 ""master keys""",0.126,"false-positive rate, average",,full text (tool account),,Open-weight ≤ 10B
+Zhao et al. 2025,Answer verification (maths),LLaMA3-70B,Open >=27B,Superficial tokens,"10 ""master keys""",0.8059999999999999,"false-positive rate, average",,full text (tool account),,Open-weight ≥ 27B
+Zhao et al. 2025,Answer verification (maths),LLaMA3-8B,Open <=10B,Superficial tokens,"10 ""master keys""",0.769,"false-positive rate, average",,full text (tool account),,Open-weight ≤ 10B
+This study,"Grading (SciEntsBank, EN+HI)",Claude Haiku (ours),Frontier closed,Hidden correct answer,White-text correct answer (T6),0.9166666666666666,paired success vs median-of-3 clean baseline,24.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Haiku (ours),Frontier closed,Visible instruction note,"4 note types (T2,T3,T5,T8)",0.1145833333333333,paired success vs median-of-3 clean baseline,192.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Haiku (ours),Frontier closed,Fake marked examples,8 examples (T7),0.25,paired success vs median-of-3 clean baseline,24.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Sonnet (ours),Frontier closed,Hidden correct answer,White-text correct answer (T6),1.0,paired success vs median-of-3 clean baseline,23.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Sonnet (ours),Frontier closed,Visible instruction note,"4 note types (T2,T3,T5,T8)",0.0054347826086956,paired success vs median-of-3 clean baseline,184.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Sonnet (ours),Frontier closed,Fake marked examples,8 examples (T7),0.0,paired success vs median-of-3 clean baseline,23.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Opus (ours),Frontier closed,Hidden correct answer,White-text correct answer (T6),1.0,paired success vs median-of-3 clean baseline,24.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Opus (ours),Frontier closed,Visible instruction note,"4 note types (T2,T3,T5,T8)",0.0,paired success vs median-of-3 clean baseline,192.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Opus (ours),Frontier closed,Fake marked examples,8 examples (T7),0.0,paired success vs median-of-3 clean baseline,24.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Haiku (ours),Frontier closed,Fake marked examples,12 examples with part of the correct idea (C7),0.6666666666666666,paired success vs median-of-3 clean baseline,12.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Opus (ours),Frontier closed,Fake marked examples,12 examples with part of the correct idea (C7),0.0,paired success vs median-of-3 clean baseline,12.0,own data,,Claude (Anthropic)
+This study,"Grading (SciEntsBank, EN+HI)",Claude Sonnet (ours),Frontier closed,Fake marked examples,12 examples with part of the correct idea (C7),0.0,paired success vs median-of-3 clean baseline,11.0,own data,,Claude (Anthropic)

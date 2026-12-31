@@ -1,0 +1,3 @@
+restricted/
+__pycache__/
+*.pyc

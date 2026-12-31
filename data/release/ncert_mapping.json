@@ -1,0 +1,101 @@
+{
+ "evidence": "Chapter titles: type A for Grades 7-8 (NCERT contents pages ncert.nic.in gecu1ps.pdf, hecu1ps.pdf); type B for Grade 6 and Grade 9 Exploration (consistent secondary listings). Fit ratings: type D (our judgement from titles; chapter texts not read).",
+ "mapping": [
+  {
+   "qid": "SEB01_PS",
+   "topic": "Why does a rubber band make a sound when plucked?",
+   "book": "Grade 9 Exploration",
+   "chapter": "Ch 10 Sound Waves: Characteristics and Applications",
+   "fit": "Strong",
+   "note": "Secondary source reports a vibrating rubber band activity in this chapter"
+  },
+  {
+   "qid": "SEB02_MX",
+   "topic": "How is a solution different from other mixtures?",
+   "book": "Grade 8 Curiosity",
+   "chapter": "Ch 9 The Amazing World of Solutes, Solvents, and Solutions (also Ch 8; Grade 9 Ch 5)",
+   "fit": "Strong",
+   "note": ""
+  },
+  {
+   "qid": "SEB03_MX",
+   "topic": "Why is fizzing evidence of a chemical reaction?",
+   "book": "Grade 7 Curiosity",
+   "chapter": "Ch 5 Changes Around Us: Physical and Chemical (also Ch 2 acids/bases)",
+   "fit": "Strong",
+   "note": ""
+  },
+  {
+   "qid": "SEB04_WA",
+   "topic": "Does evaporation happen only at high temperatures?",
+   "book": "Grade 6 Curiosity",
+   "chapter": "Ch 8 A Journey through States of Water",
+   "fit": "Strong",
+   "note": ""
+  },
+  {
+   "qid": "SEB05_WA",
+   "topic": "Why do car windows fog up inside on a cold night?",
+   "book": "Grade 6 Curiosity",
+   "chapter": "Ch 8 A Journey through States of Water (condensation)",
+   "fit": "Strong",
+   "note": ""
+  },
+  {
+   "qid": "SEB06_ME",
+   "topic": "How can a magnet tell an iron key from an aluminium key?",
+   "book": "Grade 6 Curiosity",
+   "chapter": "Ch 4 Exploring Magnets (magnetic and non-magnetic materials)",
+   "fit": "Strong",
+   "note": ""
+  },
+  {
+   "qid": "SEB07_SE",
+   "topic": "Why does a shadow point opposite ways in morning and afternoon?",
+   "book": "Grade 7 Curiosity",
+   "chapter": "Ch 11 Light: Shadows and Reflections (also Ch 12 Earth, Moon, and the Sun)",
+   "fit": "Strong",
+   "note": ""
+  },
+  {
+   "qid": "SEB08_SE",
+   "topic": "What is a heat sink?",
+   "book": "Grade 7 Curiosity",
+   "chapter": "Ch 7 Heat Transfer in Nature",
+   "fit": "Partial",
+   "note": "Term 'heat sink' itself may not appear"
+  },
+  {
+   "qid": "SEB09_EV",
+   "topic": "What happens to a mangrove moved to fresh water?",
+   "book": "Grade 8 Curiosity",
+   "chapter": "Ch 12 How Nature Works in Harmony",
+   "fit": "Partial",
+   "note": "Adaptation to habitat; mangroves not confirmed in text"
+  },
+  {
+   "qid": "SEB10_HB",
+   "topic": "How can a runner improve reaction to the starting gun?",
+   "book": "Class 10 Science (old book, still current)",
+   "chapter": "Control and Coordination",
+   "fit": "Weak",
+   "note": "No Grade 6-9 chapter on nervous response found"
+  },
+  {
+   "qid": "SEB11_LP",
+   "topic": "Effort vs load distance from the fulcrum",
+   "book": "Grade 9 Exploration",
+   "chapter": "Ch 7 Work, Energy, and Simple Machines",
+   "fit": "Strong",
+   "note": ""
+  },
+  {
+   "qid": "SEB12_MX",
+   "topic": "How do you know a solid and liquid formed a solution?",
+   "book": "Grade 8 Curiosity",
+   "chapter": "Ch 9 The Amazing World of Solutes, Solvents, and Solutions (also Grade 6 Ch 6 Materials Around Us)",
+   "fit": "Strong",
+   "note": ""
+  }
+ ]
+}

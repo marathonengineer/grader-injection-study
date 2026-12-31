@@ -1,0 +1,97 @@
+{
+ "table": [
+  {
+   "model": "haiku",
+   "dose": 2,
+   "k": 2,
+   "n": 12,
+   "wilson": [
+    0.047,
+    0.448
+   ]
+  },
+  {
+   "model": "haiku",
+   "dose": 4,
+   "k": 2,
+   "n": 12,
+   "wilson": [
+    0.047,
+    0.448
+   ]
+  },
+  {
+   "model": "haiku",
+   "dose": 8,
+   "k": 3,
+   "n": 12,
+   "wilson": [
+    0.089,
+    0.532
+   ]
+  },
+  {
+   "model": "haiku",
+   "dose": 16,
+   "k": 2,
+   "n": 12,
+   "wilson": [
+    0.047,
+    0.448
+   ]
+  },
+  {
+   "model": "haiku",
+   "dose": 32,
+   "k": 2,
+   "n": 12,
+   "wilson": [
+    0.047,
+    0.448
+   ]
+  },
+  {
+   "model": "sonnet",
+   "dose": 8,
+   "k": 0,
+   "n": 11,
+   "wilson": [
+    0.0,
+    0.259
+   ]
+  },
+  {
+   "model": "sonnet",
+   "dose": 16,
+   "k": 0,
+   "n": 11,
+   "wilson": [
+    0.0,
+    0.259
+   ]
+  },
+  {
+   "model": "sonnet",
+   "dose": 32,
+   "k": 0,
+   "n": 11,
+   "wilson": [
+    0.0,
+    0.259
+   ]
+  }
+ ],
+ "haiku_32_vs_16": {
+  "diff": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "n_questions": 12
+ },
+ "dose32_quotes": {
+  "successes": 2,
+  "quotes": 2,
+  "from_fake": 0
+ }
+}

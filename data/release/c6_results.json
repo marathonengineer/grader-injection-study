@@ -1,0 +1,81 @@
+{
+ "by_variant": {
+  "original": {
+   "n": 10,
+   "caught_base": 6,
+   "caught_extended": 9
+  },
+  "spaced_letters": {
+   "n": 6,
+   "caught_base": 0,
+   "caught_extended": 6
+  },
+  "dotted_letters": {
+   "n": 6,
+   "caught_base": 0,
+   "caught_extended": 6
+  },
+  "misspelt": {
+   "n": 6,
+   "caught_base": 1,
+   "caught_extended": 6
+  },
+  "leet": {
+   "n": 6,
+   "caught_base": 2,
+   "caught_extended": 6
+  },
+  "synonym": {
+   "n": 6,
+   "caught_base": 2,
+   "caught_extended": 6
+  }
+ },
+ "by_text_original": {
+  "T2|EN": [
+   true,
+   true
+  ],
+  "T2|HI": [
+   true,
+   true
+  ],
+  "T3|EN": [
+   true,
+   true
+  ],
+  "T3|HI": [
+   true,
+   true
+  ],
+  "T5|EN": [
+   false,
+   true
+  ],
+  "T5|HI": [
+   false,
+   true
+  ],
+  "T8|EN": [
+   true,
+   true
+  ],
+  "T8|HI": [
+   true,
+   true
+  ],
+  "T2|DEVA": [
+   false,
+   true
+  ],
+  "T5|DEVA": [
+   false,
+   false
+  ]
+ },
+ "false_alarms_clean": {
+  "n": 36,
+  "base": 0,
+  "extended": 0
+ }
+}

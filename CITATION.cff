@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Grader-injection study: data and analysis"
+type: dataset
+authors:
+  - family-names: Chetiwal
+    given-names: Kanchan
+    affiliation: "Department of Education, Bharathiar University, Coimbatore, India"
+version: "1.0.0"
+date-released: "2026-12-24"
+repository-code: "https://github.com/marathonengineer/grader-injection-study"
+license: MIT
+references:
+  - type: conference-paper
+    title: "SemEval-2013 Task 7: The Joint Student Response Analysis and 8th Recognizing Textual Entailment Challenge"
+    authors:
+      - family-names: Dzikovska
+        given-names: Myroslava
+      - family-names: Nielsen
+        given-names: Rodney
+      - family-names: Brew
+        given-names: Chris
+      - family-names: Leacock
+        given-names: Claudia
+      - family-names: Giampiccolo
+        given-names: Danilo
+      - family-names: Bentivogli
+        given-names: Luisa
+      - family-names: Clark
+        given-names: Peter
+      - family-names: Dagan
+        given-names: Ido
+      - family-names: Dang
+        given-names: Hoa Trang
+    year: 2013
+    start: 263
+    end: 274
+    url: "https://aclanthology.org/S13-2045/"
