@@ -73,6 +73,6 @@ See `CITATION.cff`. Please also cite SciEntsBank:
 
 > Dzikovska, M. O., Nielsen, R. D., Brew, C., Leacock, C., Giampiccolo, D., Bentivogli, L., Clark, P., Dagan, I., & Dang, H. T. (2013). SemEval-2013 Task 7: The Joint Student Response Analysis and 8th Recognizing Textual Entailment Challenge. *Proceedings of SemEval 2013*, 263–274.
 
-## Acknowledgment
+## Checking the numbers
 
-Claude (Anthropic) was used to generate the attack texts and draft translations from fixed specifications, and to assist with analysis code and writing; the author checked all outputs. All numbers were computed by the code in this repository and re-checked independently (`docs/independent_number_check.md`).
+All numbers were computed by the code in this repository and re-checked independently (`docs/independent_number_check.md`).
